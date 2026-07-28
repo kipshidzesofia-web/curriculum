@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Diseñador Front-End</title>
+    <style>
+        :root {
+            --primary-color: #f8c8dc;  /* Rosa claro */
+            --secondary-color: #f3a6c8; /* Rosa medio */
+            --accent-color: #e75480;   /* Rosa oscuro */
+            --light-bg: #fff0f6;       /* Rosa muy claro */
+            --dark-text: #4a4a4a;      /* Texto oscuro */
+            --light-text: #ffffff;     /* Texto claro */
+        }
+       
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--dark-text);
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #ffffff;
+        }
+       
+        .cv-container {
+            display: grid;
+            grid-template-columns: 35% 65%;
+            gap: 30px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            border-radius: 15px;
+            overflow: hidden;
+        }
+       
+        /* Columna izquierda */
+        .left-column {
+            background-color: var(--primary-color);
+            color: var(--dark-text);
+            padding: 30px;
+        }
+       
+        .profile {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .profile h2{
+            font-size: 30px;
+            color: var(--accent-color);
+            margin-bottom: 10px;
+        }
+        .profile .subtitle{
+            font-size: 18px;
+            font-weight: 500;
+        }
+       
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--accent-color);
+            margin-bottom: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+       
+        .contact-info {
+            margin-bottom: 30px;
+        }
+       
+        .contact-info a {
+            color: var(--dark-text);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            transition: color 0.3s;
+        }
+       
+        .contact-info a:hover {
+            color: var(--accent-color);
+        }
+       
+        .contact-info i {
+            margin-right: 10px;
+            color: var(--accent-color);
+            width: 20px;
+            text-align: center;
+        }
+       
+        .section-title {
+            color: var(--accent-color);
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 5px;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+       
+        .skills-list {
+            list-style-type: none;
+            padding-left: 0;
+        }
+       
+        .skills-list li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            padding: 8px;
+            background-color: rgba(255,255,255,0.7);
+            border-radius: 5px;
+        }
+       
+        .skills-list i {
+            margin-right: 8px;
+            color: var(--accent-color);
+        }
+       
+        /* Columna derecha */
+        .right-column {
+            padding: 30px;
+            background-color: #ffffff;
+        }
+       
+        .name-title {
+            background: linear-gradient(180deg, var(--secondary-color), var(--accent-color));
+            color: white;
+            padding: 25px;
+            margin: -30px -30px 30px -30px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+       
+        h1 {
+            margin: 0;
+            font-size: 2em;
+            letter-spacing: 1px;
+        }
+       
+        .subtitle {
+            margin: 5px 0 0;
+            font-weight: normal;
+            font-size: 1.1em;
+        }
+       
+        .experience-item, .education-item {
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 1px dashed var(--secondary-color);
+        }
+       
+        .job-title, .degree {
+            font-weight: bold;
+            color: var(--accent-color);
+            font-size: 1.1em;
+        }
+       
+        .company, .institution {
+            font-weight: bold;
+        }
+       
+        .date {
+            color: #888;
+            font-style: italic;
+            font-size: 0.9em;
+            margin: 5px 0;
+        }
+       
+        .project-card {
+            background-color: var(--light-bg);
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            border-left: 4px solid var(--accent-color);
+            transition: transform 0.3s;
+        }
+       
+        .project-card:hover {
+            transform: translateY(-3px);
+        }
+       
+        .project-title {
+            color: var(--accent-color);
+            margin-top: 0;
+        }
+       
+        @media (max-width: 768px) {
+            .cv-container {
+                grid-template-columns: 1fr;
+            }
+           
+            .left-column, .right-column {
+                padding: 20px;
+            }
+           
+            .name-title {
+                margin: -20px -20px 20px -20px;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="cv-container">
+        <!-- Columna izquierda -->
+        <div class="left-column">
+            <div class="profile">
+                
+                <h2>Sophio Kiphshidze</h2>
+                <p class="subtitle">Disarrolladora Front-End Junior</p>
+            </div>
+           
+            <div class="contact-info">
+                <h3 class="section-title">Contacto</h3>
+                <a href="mailto:kipshidzesofia@gmail.com"><i class="fas fa-envelope"></i>kipshidzesofia@gmail.com</a>
+                <a href="tel:+34632645560"><i class="fas fa-phone"></i> +34 632 645 560</a>
+                
+                
+                <a href="https://sofiakipshidze.free.nf/tuperfil" target="_blank"><i class="fab fa-github"></i> sofiakipshidze.free.nf</a>
+                <a href="#"><i class="fas fa-map-marker-alt"></i> Barcelona, España</a>
+            </div>
+           
+            <div class="skills">
+                <h3 class="section-title">Habilidades Técnicas</h3>
+                <ul class="skills-list">
+                    <li><i class="fas fa-code"></i> HTML5</li>
+                    <li><i class="fas fa-code"></i> CSS3</li>
+                    <li><i class="fab fa-js"></i>JavaScript </li>
+                    <li><i class="fas fa-mobile-alt"></i>Responsive Design</li>
+                    <li><i class="fab fa-git-alt"></i> Git & GitHub</li>
+                    <li><i class="fas fa-laptop-code"></i> Visaual Studio Code </li>
+                    <li><i class="fab fa-wordpress"></i> WordPress(Básico)</li>
+                    <li><i class="fas fa-search"></i> SEO (Básico)</li>
+                </ul>
+            </div>
+           
+            <div class="languages">
+                <h3 class="section-title">Idiomas</h3>
+                <ul class="skills-list">
+                    <li><i class="fas fa-language"></i> Georgiano (Nativo)</li>
+                    <li><i class="fas fa-language"></i> Español (Intermedio)</li>
+                    <li><i class="fas fa-language"></i> Inglés (Intermedio)</li>
+                    <li><i class="fas fa-language"></i> Ruso (Avanzado)</li>
+                </ul>
+            </div>
+        </div>
+       
+        <!-- Columna derecha -->
+        <div class="right-column">
+            <div class="name-title">
+                <h1>Sophio Kiphshidze</h1>
+                <p class="subtitle">Diseñador Front-End Junior</p>
+            </div>
+           
+            <section>
+                <h3 class="section-title">Sobre Mí</h3>
+                <p>
+                Soy desarrolladora Front-End Junior con Formación en desarrollo web. Me apasiona crear páginas web modernas, funcionales y responsive utilizando HTML, CSS, y JavaScript.
+                
+                </p>
+            </section>
+           
+            
+           
+            <section>
+                <h3 class="section-title">Educación</h3>
+                <div class="education-item">
+                    <div class="degree">Certificado Profesional en Desarrollo de Aplicac con Tecnologías Web</div>
+                    <div class="institution">  CTS Centro de Formación, Barcelona</div>
+                    <div class="date">2026</div>
+                </div>
+            </section>
+           
+            <section>
+                <h3 class="section-title">Proyectos Destacados</h3>
+                <div class="project-card">
+                    <h4 class="project-title">SalyNails Beauty</h4>
+                    <p>Diseño y desarrollo completo de una página web Profesional para un salón de Uñas.</p>
+                    <p><strong>Tecnologías:</strong> HTML5,CSS3,JavaScript, RResponsive Design,GitHub y Vercel.</p>
+                </div>
+            
+            </section>
+        </div>
+    </div>
+</body>
+</html>
